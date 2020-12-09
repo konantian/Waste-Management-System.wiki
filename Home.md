@@ -1,4 +1,5 @@
-### This repo used for refactoring the mini project 1 from CMPUT291 
+## Original specification about CMPUT 291 Mini Project 1
+----
 
 #### Clarifications and updates:
 
