@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/signup/
+  `/api/signup/`
 
 * **Method:**
 
