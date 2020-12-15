@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/accountManager/summaryReport/
+  `/api/accountManager/summaryReport/`
 
 * **Method:**
 
