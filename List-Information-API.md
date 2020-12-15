@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/accountManager/listInformation/
+  `/api/accountManager/listInformation/`
 
 * **Method:**
 
