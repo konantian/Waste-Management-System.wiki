@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/login/
+  `/api/login/`
 
 * **Method:**
 
@@ -28,7 +28,7 @@
     **Content:** 
 ```json
 { 
-    "success" : "Welcome to the waste management system!",
+    "success": "Welcome to the waste management system!",
     "role" : "accountManager",
     "userId" : "11111",
     "name" : "Jack Ma"
