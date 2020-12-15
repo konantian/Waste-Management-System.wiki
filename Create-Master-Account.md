@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /api/accountManager/createAccount/
+  `/api/accountManager/createAccount/`
 
 * **Method:**
 
