@@ -4,7 +4,7 @@
 
 * **URL**
 
-  `/api/accountManager/summaryReport/`
+  `/api/supervisor/customerReport/`
 
 * **Method:**
 
@@ -16,8 +16,6 @@
  
    `pid=[string]`
 
-   `account=[string]`
-
 * **Data Params**
 
     None
@@ -28,10 +26,12 @@
     **Content:** 
 ```json
 { 
-    "count": 2,
-    "type_count" : 3,
-    "price_sum" : 1342.78,
-    "cost_sum" : 1198.7
+    "mangaer_id": "34725",
+    "manager_name": "Jack Ma",
+    "service_count": 5,
+    "cost_sum": 4765.3,
+    "price_sum": 5487.2,
+    "type_count": 3
 }
 ```
  
@@ -39,18 +39,11 @@
 
   * **Code:** 400 BAD REQUEST <br />
     **Content:** `{ error : "This master account does not exist, please enter again" }`
-  OR
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "This account does not managed by you, please select another account" }`. 
-  OR
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "This account has no data to generate the report" }`
-
 
 * **Sample Call:**
 
  ```javascript
-axios.get('/api/accountManager/summaryReport/',
+axios.get('/api/supervisor/customerReport/',
 {
    "pid" : "11111",
    "account" : "88888888"
