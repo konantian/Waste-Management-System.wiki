@@ -45,7 +45,6 @@
  ```javascript
 axios.get('/api/supervisor/customerReport/',
 {
-   "pid" : "11111",
-   "account" : "88888888"
+   "pid" : "11111"
 })
  ```
